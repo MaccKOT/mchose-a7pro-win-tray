@@ -1,6 +1,6 @@
 [package]
 name = "a7pro-tray"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 
 [dependencies]
@@ -8,6 +8,14 @@ hidapi = "2.6"
 tao = "0.30"
 tray-icon = "0.19"
 tauri-winrt-notification = "0.8"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_Console",
+    "Win32_System_Threading",
+] }
 
-[target.x86_64-pc-windows-msvc]
-rustflags = ["-C", "target-feature=+crt-static"]
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

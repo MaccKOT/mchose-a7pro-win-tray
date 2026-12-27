@@ -1,4 +1,4 @@
-# MCHOSE A7 Pro Tray
+# MCHOSE A7 Pro Tray (windows)
 
 Трей-утилита для Windows 11, которая показывает заряд аккумулятора, текущий DPI и состояние подключения мыши **MCHOSE A7 Pro** в системном трее. Примеры работы с API и HID были взяты из этого репозитория: [alexfrih/mchose-linux](https://github.com/alexfrih/mchose-linux)
 

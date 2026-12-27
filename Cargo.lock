@@ -4,12 +4,13 @@ version = 4
 
 [[package]]
 name = "a7pro-tray"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "hidapi",
  "tao",
  "tauri-winrt-notification",
  "tray-icon",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
